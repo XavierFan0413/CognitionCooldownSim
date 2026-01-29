@@ -5,3 +5,6 @@ src/*.egg-info/
 *.egg-info/
 dist/
 build/
+*.egg-info/
+src/*.egg-info/
+__pycache__/
